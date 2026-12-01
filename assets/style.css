@@ -82,11 +82,27 @@ p { text-wrap: pretty; }
 .section { padding-block: clamp(3rem, 5.7vw, 5.8rem); }
 .section-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.65rem; }
 .students-home { padding-top: 0; }
-.students-table { width: 100%; border-collapse: collapse; text-align: left; border-top: 2px solid var(--navy); }
-.students-table th, .students-table td { padding: .7rem clamp(.45rem, 1.6vw, 1.35rem); border-bottom: 1px solid var(--line); vertical-align: top; }
-.students-table thead th { background: var(--surface); color: var(--slate); font-size: .88rem; font-weight: 650; }
-.students-table tbody th { width: 43%; color: var(--navy); font-weight: 600; }
-.students-table td { color: var(--slate); }
+#phd-students-title { font-weight: 700; }
+.section-menu .students-jump { color: var(--navy); padding-block: .9rem; }
+.student-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13.25rem), 1fr));
+  gap: .85rem;
+}
+.student-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .45rem;
+  padding: 1.05rem 1.15rem;
+  background: linear-gradient(150deg, var(--pale-blue), var(--paper) 75%);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--blue);
+  border-radius: .38rem;
+}
+.student-card h3 { font: 650 1.13rem/1.23 var(--sans); }
+.student-card p { margin: 0; color: var(--slate); font-size: .93rem; }
+.student-card a { margin-top: auto; padding-top: .38rem; font-size: .85rem; font-weight: 650; }
 .topic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 4vw, 4rem); border-top: 2px solid var(--navy); }
 .topic { padding: 1.65rem 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; align-items: start; }
 .topic h3 { font: 500 clamp(1.55rem,2.25vw,2.15rem)/1.12 var(--serif); letter-spacing: -.04em; }

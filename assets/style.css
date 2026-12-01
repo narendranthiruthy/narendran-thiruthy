@@ -163,6 +163,9 @@ p { text-wrap: pretty; }
 address { font-style: normal; margin: .8rem 0; }
 footer { background: var(--navy); color: #d8e1ef; }
 .foot { padding-block: 2.5rem; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+.page-views { border-top: 1px solid #40516a; padding-block: .75rem 1rem; }
+.page-views a, .page-views img { display: block; width: fit-content; }
+.page-views img { height: 20px; width: auto; color: white; }
 .foot-name { font: 500 1.6rem var(--serif); color: white; text-decoration: none; }
 .foot p { font-size: .91rem; margin-top: .4rem; }
 .foot-links { display: flex; flex-wrap: wrap; gap: .85rem 1.55rem; }

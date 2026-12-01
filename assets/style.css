@@ -132,6 +132,8 @@ p { text-wrap: pretty; }
 .entry .overline, .course .overline, .grant .overline { margin-bottom: .45rem; }
 .course .instructor { font-weight: 650; margin-bottom: .6rem; }
 .course .text-link { margin-top: .7rem; }
+.project-list { max-width: 1050px; }
+.project-list > h2 { margin-bottom: 1.15rem; }
 .grant { grid-template-columns: 1.65fr .85fr; }
 .grant dl { padding-left: 1.2rem; border-left: 1px solid var(--line); }
 .grant dl > div + div { margin-top: .55rem; }
@@ -165,7 +167,7 @@ footer { background: var(--navy); color: #d8e1ef; }
 .foot p { font-size: .91rem; margin-top: .4rem; }
 .foot-links { display: flex; flex-wrap: wrap; gap: .85rem 1.55rem; }
 .foot-links a { color: white; font-size: .9rem; }
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .header-row { flex-wrap: wrap; padding-block: .8rem; gap: .65rem; }
   #primary-nav { width: 100%; gap: 0 .95rem; }
   #primary-nav a { padding: .55rem 0; }
@@ -173,7 +175,7 @@ footer { background: var(--navy); color: #d8e1ef; }
   .header-row.has-menu #primary-nav { display: none; }
   .header-row.has-menu #primary-nav.is-open { display: flex; }
 }
-@media (min-width: 1101px) { .menu-toggle { display: none; } }
+@media (min-width: 1241px) { .menu-toggle { display: none; } }
 @media (max-width: 760px) {
   .hero { grid-template-columns: 1fr; }
   .hero-copy { padding: 2.8rem 5% 2.6rem; }

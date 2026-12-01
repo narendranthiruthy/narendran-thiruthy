@@ -81,6 +81,12 @@ p { text-wrap: pretty; }
 .text-link:hover { text-decoration: underline; }
 .section { padding-block: clamp(3rem, 5.7vw, 5.8rem); }
 .section-top { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 1.65rem; }
+.students-home { padding-top: 0; }
+.students-table { width: 100%; border-collapse: collapse; text-align: left; border-top: 2px solid var(--navy); }
+.students-table th, .students-table td { padding: .7rem clamp(.45rem, 1.6vw, 1.35rem); border-bottom: 1px solid var(--line); vertical-align: top; }
+.students-table thead th { background: var(--surface); color: var(--slate); font-size: .88rem; font-weight: 650; }
+.students-table tbody th { width: 43%; color: var(--navy); font-weight: 600; }
+.students-table td { color: var(--slate); }
 .topic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 4vw, 4rem); border-top: 2px solid var(--navy); }
 .topic { padding: 1.65rem 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; align-items: start; }
 .topic h3 { font: 500 clamp(1.55rem,2.25vw,2.15rem)/1.12 var(--serif); letter-spacing: -.04em; }
